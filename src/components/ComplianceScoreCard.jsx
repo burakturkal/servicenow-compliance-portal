@@ -76,7 +76,7 @@ function ArcGauge({ score, grade }) {
           textAnchor="middle"
           dominantBaseline="middle"
           className="arc-gauge__score-text"
-          fill="var(--color-text-primary)"
+          fill="currentColor"
         >
           {animatedScore}
         </text>
